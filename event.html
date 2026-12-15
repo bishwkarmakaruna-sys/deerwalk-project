@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>Event Handling</title>
+    </head>
+    <body>
+      <h4>Event Handling</h4><br> 
+      Full Name: <input type="text" id="name" placeholder="Enter your name"/><br><br>
+        Date of Birth: <input type="date" id="dob" placeholder="Enter your date of birth"/><br><br>
+      Email: <input type="email" id="Email" placeholder="Enter your email"/><br><br>
+      Address: <input type="text" id="Address" placeholder="Enter your address"/><br><br>
+      Contact: <input type="number" id="Contact" placeholder="Enter your contact"/><br><br>
+      Gender: <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female<br><br>
+      <button onclick="greeting()">Submit</button>
+      <p id="message">User Details</p>
+        <script>
+            function greeting() {
+                let name = document.getElementById("name").value;
+                let dob = document.getElementById("dob").value;
+                let email = document.getElementById("Email").value;
+                let address = document.getElementById("Address").value;
+                let contact = document.getElementById("Contact").value;
+                let gender = document.querySelector('input[name="gender"]:checked');
+                if (gender) {
+                    gender = gender.value;
+                }
+                document.getElementById("message").innerHTML = "Hare Krishna, " +"<br>" +
+                "Name:" + name +"<br>"
+             + " DOD:" + dob + "<br>" 
+                + "Email:" + email + "<br>" 
+                + "Address:" + address + "<br>"
+                 + "Contact:" + contact + "<br>" 
+                 + "Gender:" + gender + ".";
+                 
+            
+            }
+        </script>
+    </body>
+</html>
